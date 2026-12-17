@@ -3,7 +3,7 @@
 
 package:
   name: r-mongolite
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7c8e64bad51e893365a6edbe142307091d6965486ed2dc629338e0fab4a859af
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
